@@ -1,0 +1,946 @@
+/* ===========================================================================
+   Full-site theme overhauls. These are crate-only limited themes, so when
+   someone equips one the whole UI changes shape, not just the colours.
+   ======================================================================== */
+
+/* ---------------------------- FRUTIGER AERO ---------------------------- */
+body[data-mode="native"][data-theme="ltd_site_frutiger"] {
+  background:
+    radial-gradient(1100px 520px at 12% -10%, rgba(255, 255, 255, .95), transparent 60%),
+    radial-gradient(800px 420px at 88% 8%, rgba(126, 249, 192, .55), transparent 65%),
+    linear-gradient(180deg, #7fd7f5 0%, #b9eeff 38%, #e7fff6 72%, #ffffff 100%) !important;
+  color: #063b4a !important;
+}
+body[data-mode="native"][data-theme="ltd_site_frutiger"]::before {
+  content: "";
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background:
+    radial-gradient(circle at 18% 78%, rgba(255, 255, 255, .55) 0 26px, transparent 27px),
+    radial-gradient(circle at 76% 62%, rgba(255, 255, 255, .45) 0 40px, transparent 41px),
+    radial-gradient(circle at 46% 88%, rgba(255, 255, 255, .35) 0 18px, transparent 19px),
+    radial-gradient(circle at 88% 26%, rgba(255, 255, 255, .4) 0 30px, transparent 31px);
+}
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-grid-bg { display: none; }
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-landing { background: transparent; }
+
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-nav,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-marquee-top {
+  background: rgba(255, 255, 255, .55) !important;
+  backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid rgba(255, 255, 255, .8) !important;
+  color: #063b4a !important;
+  box-shadow: 0 8px 30px rgba(6, 59, 74, .12);
+}
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-nav-logo { color: #0b7f6a !important; }
+
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-section {
+  border: none !important;
+  margin: 26px auto;
+  max-width: 1320px;
+  border-radius: 34px;
+  background: rgba(255, 255, 255, .5);
+  backdrop-filter: blur(22px) saturate(150%);
+  box-shadow: 0 20px 60px rgba(6, 59, 74, .14), inset 0 1px 0 rgba(255, 255, 255, .9);
+}
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-leaderboard,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-vs-lobby,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-garage-card,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-car-card,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-hud-item,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-bounty-card {
+  background: rgba(255, 255, 255, .62) !important;
+  border: 1px solid rgba(255, 255, 255, .9) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 10px 26px rgba(6, 59, 74, .12), inset 0 1px 0 #fff !important;
+  color: #063b4a !important;
+  backdrop-filter: blur(12px);
+}
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-h1,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-h2,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-ov-title,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-shop-head {
+  color: #0b7f6a !important;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, .9) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-btn,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-toggle,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-pick,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-nav-link,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-account,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-sound,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-field {
+  border-radius: 999px !important;
+  border: 1px solid rgba(255, 255, 255, .9) !important;
+  background: linear-gradient(180deg, #ffffff 0%, #d8f6ff 48%, #a9e6f7 100%) !important;
+  color: #064a5a !important;
+  box-shadow: 0 6px 16px rgba(6, 59, 74, .16), inset 0 1px 0 #fff !important;
+  transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease;
+}
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-field { border-radius: 18px !important; }
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-btn:hover,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-toggle:hover,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-pick:hover,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-nav-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(6, 59, 74, .22), inset 0 1px 0 #fff !important;
+}
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-pick.on,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-nav-link.active,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-toggle.on {
+  background: linear-gradient(180deg, #d9ffe9 0%, #79f0c0 55%, #17c79a 100%) !important;
+  color: #04352c !important;
+}
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-muted { color: #3c7c8c !important; }
+body[data-mode="native"][data-theme="ltd_site_frutiger"] .eb-footer,
+body[data-mode="native"][data-theme="ltd_site_frutiger"] footer {
+  background: rgba(255, 255, 255, .55) !important;
+  border-top: 1px solid rgba(255, 255, 255, .9) !important;
+  color: #063b4a !important;
+}
+
+/* ------------------------------- XBOX GREEN ---------------------------- */
+body[data-mode="native"][data-theme="ltd_site_xbox"] {
+  background:
+    radial-gradient(760px 760px at 50% 44%, rgba(62, 207, 62, .28), transparent 62%),
+    radial-gradient(1200px 600px at 50% 120%, rgba(16, 124, 16, .35), transparent 70%),
+    #041007 !important;
+  color: #eafff0 !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"]::before {
+  content: "";
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background:
+    repeating-conic-gradient(from 0deg at 50% 44%, rgba(62, 207, 62, .07) 0deg 6deg, transparent 6deg 12deg);
+  mask-image: radial-gradient(circle at 50% 44%, #000 0 42%, transparent 62%);
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-grid-bg { opacity: .18; }
+
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-nav {
+  background: linear-gradient(180deg, rgba(8, 32, 12, .95), rgba(4, 16, 7, .9)) !important;
+  border-bottom: 2px solid #3ecf3e !important;
+  box-shadow: 0 0 34px rgba(62, 207, 62, .35);
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-nav-link {
+  border-radius: 0 !important;
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+  background: rgba(62, 207, 62, .08) !important;
+  color: #d6ffdf !important;
+  border: 1px solid rgba(62, 207, 62, .35) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-nav-link.active {
+  background: linear-gradient(180deg, #57e857, #107c10) !important;
+  color: #03230a !important;
+  box-shadow: 0 0 22px rgba(62, 207, 62, .8) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-section {
+  border-top: 1px solid rgba(62, 207, 62, .35) !important;
+  background: linear-gradient(180deg, rgba(8, 28, 12, .55), rgba(4, 14, 6, .35));
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-leaderboard,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-vs-lobby,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-garage-card,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-car-card,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-hud-item,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-bounty-card {
+  background: linear-gradient(180deg, rgba(10, 38, 14, .9), rgba(4, 16, 7, .9)) !important;
+  border: 1px solid #3ecf3e !important;
+  border-radius: 10px !important;
+  box-shadow: 0 0 18px rgba(62, 207, 62, .28), inset 0 1px 0 rgba(255, 255, 255, .06) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-btn,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-toggle,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-pick,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-account,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-sound {
+  border-radius: 999px !important;
+  background: radial-gradient(circle at 30% 20%, #6bf06b, #107c10 70%) !important;
+  border: 1px solid #9dffb0 !important;
+  color: #03230a !important;
+  box-shadow: 0 0 16px rgba(62, 207, 62, .45) !important;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-btn:hover,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-toggle:hover,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-pick:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 26px rgba(62, 207, 62, .75) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-pick.on {
+  background: radial-gradient(circle at 30% 20%, #eafff0, #3ecf3e 70%) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-h1,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-h2,
+body[data-mode="native"][data-theme="ltd_site_xbox"] .eb-ov-title {
+  color: #9dffb0 !important;
+  text-shadow: 0 0 22px rgba(62, 207, 62, .7) !important;
+}
+
+/* reduced-motion users get none of the fancy transitions */
+html[data-a11y-motion="off"] body[data-mode="native"][data-theme="ltd_site_frutiger"] *,
+html[data-a11y-motion="off"] body[data-mode="native"][data-theme="ltd_site_xbox"] * {
+  transition: none !important;
+  animation: none !important;
+}
+
+/* ------------------------------- WII MENU ------------------------------ */
+body[data-mode="native"][data-theme="ltd_site_wii"] {
+  background:
+    radial-gradient(900px 500px at 50% -15%, #ffffff, transparent 70%),
+    linear-gradient(180deg, #f7fbfe 0%, #e4f1fb 60%, #cfe7f7 100%) !important;
+  color: #17313f !important;
+}
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-grid-bg { display: none; }
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-nav,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-marquee-top {
+  background: #ffffff !important;
+  border-bottom: 1px solid #cfe0ec !important;
+  color: #17313f !important;
+  box-shadow: 0 2px 10px rgba(23, 49, 63, .1);
+}
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-section {
+  border: none !important;
+  margin: 22px auto; max-width: 1280px; border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 6px 24px rgba(23, 49, 63, .12);
+}
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-leaderboard,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-vs-lobby,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-hud-item,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-garage-card,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-car-card,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-bounty-card {
+  background: #ffffff !important;
+  border: 1px solid #d7e7f2 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 14px rgba(23, 49, 63, .1) !important;
+  color: #17313f !important;
+}
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-btn,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-toggle,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-pick,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-nav-link,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-account,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-sound {
+  border-radius: 999px !important;
+  background: linear-gradient(180deg, #ffffff, #eaf4fb) !important;
+  border: 1px solid #b9d7ea !important;
+  color: #0a6fb0 !important;
+  box-shadow: 0 3px 8px rgba(23, 49, 63, .12) !important;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-btn:hover,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-pick:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(10, 111, 176, .25) !important; }
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-pick.on,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-nav-link.active { background: linear-gradient(180deg, #9fd6ff, #4fb6ec) !important; color: #06344f !important; }
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-h1,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-h2,
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-ov-title { color: #0a86d0 !important; text-shadow: none !important; }
+body[data-mode="native"][data-theme="ltd_site_wii"] .eb-muted { color: #5c7f92 !important; }
+
+/* ------------------------------ MODERN FLAT ---------------------------- */
+body[data-mode="native"][data-theme="ltd_site_flat"] {
+  background: #f5f7fa !important;
+  color: #1e2430 !important;
+}
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-grid-bg { display: none; }
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-nav,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-marquee-top {
+  background: #ffffff !important; color: #1e2430 !important;
+  border-bottom: 1px solid #e4e8ef !important; box-shadow: 0 1px 3px rgba(30, 36, 48, .08);
+}
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-section {
+  border: none !important; margin: 18px auto; max-width: 1240px;
+  border-radius: 12px; background: #ffffff; box-shadow: 0 1px 3px rgba(30, 36, 48, .1);
+}
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-leaderboard,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-vs-lobby,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-hud-item,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-garage-card,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-car-card,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-bounty-card {
+  background: #ffffff !important; border: 1px solid #e4e8ef !important;
+  border-radius: 10px !important; box-shadow: none !important; color: #1e2430 !important;
+}
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-btn,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-toggle,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-pick,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-nav-link,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-account,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-sound {
+  border-radius: 8px !important; background: #3d8bfd !important; color: #ffffff !important;
+  border: none !important; box-shadow: none !important; transition: background-color .15s ease;
+}
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-toggle,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-pick,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-nav-link { background: #eef2f7 !important; color: #1e2430 !important; }
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-pick.on,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-nav-link.active { background: #3d8bfd !important; color: #fff !important; }
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-h1,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-h2,
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-ov-title { color: #1e2430 !important; text-shadow: none !important; }
+body[data-mode="native"][data-theme="ltd_site_flat"] .eb-muted { color: #6b7280 !important; }
+
+/* ------------------------------ PLAYSTATION ---------------------------- */
+body[data-mode="native"][data-theme="ltd_site_playstation"] {
+  background:
+    radial-gradient(1000px 600px at 50% -10%, rgba(0, 160, 255, .35), transparent 65%),
+    linear-gradient(180deg, #02060f 0%, #03142b 55%, #041c3a 100%) !important;
+  color: #eaf2ff !important;
+}
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-grid-bg { opacity: .12; }
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-nav {
+  background: rgba(3, 20, 43, .85) !important;
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(0, 160, 255, .5) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-section {
+  border-top: 1px solid rgba(0, 160, 255, .25) !important;
+  background: linear-gradient(180deg, rgba(4, 24, 50, .6), rgba(2, 10, 22, .35));
+}
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-leaderboard,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-vs-lobby,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-hud-item,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-garage-card,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-car-card,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-bounty-card {
+  background: linear-gradient(180deg, rgba(8, 36, 72, .85), rgba(3, 16, 34, .85)) !important;
+  border: 1px solid rgba(0, 160, 255, .55) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 8px 26px rgba(0, 120, 255, .22), inset 0 1px 0 rgba(255, 255, 255, .08) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-btn,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-toggle,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-pick,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-nav-link,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-account,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-sound {
+  border-radius: 999px !important;
+  background: linear-gradient(180deg, #2ea8ff, #0057b8) !important;
+  border: 1px solid rgba(180, 225, 255, .7) !important;
+  color: #f2f9ff !important;
+  box-shadow: 0 6px 18px rgba(0, 120, 255, .35) !important;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-pick.on,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-nav-link.active {
+  background: linear-gradient(180deg, #d9f0ff, #4fa8ff) !important; color: #002a54 !important;
+}
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-h1,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-h2,
+body[data-mode="native"][data-theme="ltd_site_playstation"] .eb-ov-title {
+  color: #8fd4ff !important; text-shadow: 0 0 18px rgba(0, 160, 255, .55) !important;
+}
+
+/* ---------------------------- EDWARD'S OWN (mythic) -------------------- */
+body[data-mode="native"][data-theme="ltd_site_edward"] {
+  background:
+    radial-gradient(800px 500px at 20% 0%, rgba(255, 0, 102, .35), transparent 60%),
+    radial-gradient(700px 500px at 85% 20%, rgba(255, 191, 0, .28), transparent 65%),
+    #07060a !important;
+}
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-section {
+  border-top: 2px solid #ff0066 !important;
+  background: linear-gradient(180deg, rgba(30, 6, 18, .6), rgba(8, 6, 12, .3));
+}
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-leaderboard,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-vs-lobby,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-hud-item,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-bounty-card {
+  background: rgba(16, 8, 14, .9) !important;
+  border: 2px solid transparent !important;
+  border-radius: 14px !important;
+  background-image:
+    linear-gradient(rgba(16, 8, 14, .95), rgba(16, 8, 14, .95)),
+    linear-gradient(120deg, #ff0066, #ffbf00, #00e5ff, #ff0066) !important;
+  background-origin: border-box !important;
+  background-clip: padding-box, border-box !important;
+  box-shadow: 0 0 26px rgba(255, 0, 102, .3) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-btn,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-toggle,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-pick,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-nav-link {
+  border-radius: 999px !important;
+  background: linear-gradient(120deg, #ff0066, #ffbf00) !important;
+  color: #100810 !important;
+  border: none !important;
+  box-shadow: 0 0 18px rgba(255, 191, 0, .45) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-h1,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-h2,
+body[data-mode="native"][data-theme="ltd_site_edward"] .eb-ov-title {
+  background: linear-gradient(120deg, #ff0066, #ffbf00, #00e5ff);
+  -webkit-background-clip: text; background-clip: text; color: transparent !important;
+  text-shadow: none !important;
+}
+
+/* =========================== ANIMATED DIAMOND VAULT THEMES =========================== */
+
+@keyframes eb-x360-blade-sweep {
+  0%, 100% { transform: translateX(-3%) rotate(-7deg); opacity: 0.85; }
+  50% { transform: translateX(3%) rotate(-5deg); opacity: 1; }
+}
+@keyframes eb-x360-nexus-pulse {
+  0%, 100% { transform: scale(0.96); opacity: 0.7; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+@keyframes eb-prism-flow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes eb-holo-scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+@keyframes eb-nebula-spin {
+  0% { transform: rotate(0deg) scale(1.04); }
+  50% { transform: rotate(180deg) scale(1.12); }
+  100% { transform: rotate(360deg) scale(1.04); }
+}
+@keyframes eb-mercury-sheen {
+  0% { background-position: -200% 0%; }
+  100% { background-position: 200% 0%; }
+}
+
+/* ------------------------------- XBOX 360 BLADES ------------------------------- */
+body[data-mode="native"][data-theme="ltd_site_xbox360"] {
+  background:
+    radial-gradient(620px 620px at 14% 22%, rgba(132, 204, 22, 0.34), transparent 62%),
+    radial-gradient(900px 600px at 88% 76%, rgba(56, 189, 248, 0.2), transparent 65%),
+    linear-gradient(135deg, #0b160d 0%, #142218 45%, #182328 100%) !important;
+  color: #f3fff5 !important;
+  overflow-x: hidden;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"]::before {
+  content: "";
+  position: fixed;
+  inset: -12% -10%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    linear-gradient(108deg, rgba(226, 232, 240, 0.08) 0%, rgba(226, 232, 240, 0.08) 22%, transparent 22.4%),
+    linear-gradient(108deg, transparent 24%, rgba(132, 204, 22, 0.1) 24.4%, rgba(132, 204, 22, 0.04) 44%, transparent 44.4%),
+    linear-gradient(108deg, transparent 74%, rgba(255, 255, 255, 0.07) 74.4%, transparent 94%);
+  animation: eb-x360-blade-sweep 11s ease-in-out infinite;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"]::after {
+  content: "";
+  position: fixed;
+  width: 360px;
+  height: 360px;
+  left: -90px;
+  top: 70px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(circle, rgba(163, 230, 53, 0.32) 0%, rgba(132, 204, 22, 0.1) 46%, transparent 72%);
+  border: 2px solid rgba(163, 230, 53, 0.22);
+  animation: eb-x360-nexus-pulse 5.5s ease-in-out infinite;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-grid-bg { opacity: 0.14; }
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-nav {
+  background: linear-gradient(180deg, rgba(241, 245, 249, 0.94), rgba(203, 213, 225, 0.88)) !important;
+  border-bottom: 3px solid #84cc16 !important;
+  color: #142117 !important;
+  box-shadow: 0 6px 28px rgba(132, 204, 22, 0.35);
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-nav-logo { color: #3f6212 !important; }
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-nav-link {
+  border-radius: 999px !important;
+  background: linear-gradient(180deg, #ffffff, #e2e8f0) !important;
+  color: #1e293b !important;
+  border: 1px solid #94a3b8 !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-nav-link.active,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-pick.on {
+  background: linear-gradient(180deg, #bef264 0%, #84cc16 55%, #4d7c0f 100%) !important;
+  color: #091804 !important;
+  border-color: #ecfccb !important;
+  box-shadow: 0 0 18px rgba(132, 204, 22, 0.7) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-section {
+  position: relative;
+  border-radius: 22px !important;
+  border: 1px solid rgba(226, 232, 240, 0.28) !important;
+  border-top: 3px solid #84cc16 !important;
+  background: linear-gradient(160deg, rgba(22, 34, 28, 0.86), rgba(11, 18, 15, 0.92));
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-leaderboard,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-vs-lobby,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-garage-card,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-car-card,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-hud-item,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-bounty-card {
+  background: linear-gradient(180deg, rgba(30, 44, 36, 0.92), rgba(14, 22, 18, 0.94)) !important;
+  border: 1px solid rgba(203, 213, 225, 0.35) !important;
+  border-left: 4px solid #84cc16 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.12) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-btn,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-toggle,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-pick,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-account,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-sound {
+  border-radius: 999px !important;
+  background: linear-gradient(180deg, #f8fafc 0%, #cbd5e1 48%, #94a3b8 100%) !important;
+  border: 1px solid #ffffff !important;
+  color: #0f172a !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), inset 0 1px 0 #ffffff !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-btn {
+  background: linear-gradient(180deg, #bef264 0%, #84cc16 52%, #4d7c0f 100%) !important;
+  border-color: #ecfccb !important;
+  color: #091804 !important;
+}
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-h1,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-h2,
+body[data-mode="native"][data-theme="ltd_site_xbox360"] .eb-ov-title {
+  color: #bef264 !important;
+  text-shadow: 0 0 22px rgba(132, 204, 22, 0.65) !important;
+}
+
+/* ---------------------------- DIAMOND CROWN EDITION ---------------------------- */
+body[data-mode="native"][data-theme="ltd_site_diamond_prism"] {
+  background:
+    radial-gradient(900px 540px at 18% 8%, rgba(56, 189, 248, 0.25), transparent 60%),
+    radial-gradient(760px 500px at 84% 78%, rgba(168, 85, 247, 0.24), transparent 64%),
+    linear-gradient(135deg, #030712 0%, #071226 50%, #09061a 100%) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_diamond_prism"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_diamond_prism"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_diamond_prism"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_diamond_prism"] .eb-leaderboard {
+  border: 1px solid rgba(125, 211, 252, 0.55) !important;
+  background-image: linear-gradient(115deg, rgba(15, 23, 42, 0.92) 0%, rgba(30, 58, 138, 0.28) 48%, rgba(15, 23, 42, 0.92) 100%) !important;
+  background-size: 220% 220% !important;
+  animation: eb-prism-flow 9s ease infinite;
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.25) !important;
+}
+
+/* ------------------------------- PRISMATIC FLUX ------------------------------- */
+body[data-mode="native"][data-theme="ltd_site_prism_flux"] {
+  background: linear-gradient(125deg, #070514, #1c0836, #06283d, #24072c, #070514) !important;
+  background-size: 320% 320% !important;
+  animation: eb-prism-flow 12s ease infinite;
+}
+body[data-mode="native"][data-theme="ltd_site_prism_flux"] .eb-section {
+  border-top: 2px solid transparent !important;
+  border-image: linear-gradient(90deg, #ff4fd8, #00f0ff, #fde047, #ff4fd8) 1 !important;
+}
+body[data-mode="native"][data-theme="ltd_site_prism_flux"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_prism_flux"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_prism_flux"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_prism_flux"] .eb-hud-item {
+  border-radius: 14px !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  background: linear-gradient(120deg, rgba(16, 12, 34, 0.9), rgba(255, 79, 216, 0.14), rgba(0, 240, 255, 0.14), rgba(16, 12, 34, 0.9)) !important;
+  background-size: 240% 240% !important;
+  animation: eb-prism-flow 7s ease infinite;
+}
+body[data-mode="native"][data-theme="ltd_site_prism_flux"] .eb-h1,
+body[data-mode="native"][data-theme="ltd_site_prism_flux"] .eb-h2,
+body[data-mode="native"][data-theme="ltd_site_prism_flux"] .eb-ov-title {
+  background: linear-gradient(90deg, #ff4fd8, #fde047, #00f0ff, #ff4fd8);
+  background-size: 220% auto;
+  animation: eb-prism-flow 5s linear infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  text-shadow: none !important;
+}
+
+/* ------------------------------ CYBER HOLO MATRIX ------------------------------ */
+body[data-mode="native"][data-theme="ltd_site_cyber_holo"] {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(0, 240, 255, 0.24), transparent 60%),
+    linear-gradient(180deg, #030916 0%, #051126 100%) !important;
+}
+body[data-mode="native"][data-theme="ltd_site_cyber_holo"]::after {
+  content: "";
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 120px;
+  top: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: linear-gradient(180deg, transparent, rgba(0, 240, 255, 0.12), transparent);
+  animation: eb-holo-scan 6.5s linear infinite;
+}
+body[data-mode="native"][data-theme="ltd_site_cyber_holo"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_cyber_holo"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_cyber_holo"] .eb-ed-card {
+  border: 1px solid rgba(0, 240, 255, 0.5) !important;
+  box-shadow: 0 0 22px rgba(0, 240, 255, 0.2), inset 0 0 18px rgba(124, 58, 237, 0.14) !important;
+}
+
+/* ----------------------------- SINGULARITY VORTEX ----------------------------- */
+body[data-mode="native"][data-theme="ltd_site_nebula_drift"] {
+  background: #050212 !important;
+}
+body[data-mode="native"][data-theme="ltd_site_nebula_drift"]::before {
+  content: "";
+  position: fixed;
+  inset: -25%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 35% 35%, rgba(192, 132, 252, 0.28), transparent 48%),
+    radial-gradient(circle at 68% 62%, rgba(56, 189, 248, 0.25), transparent 48%),
+    radial-gradient(circle at 52% 20%, rgba(244, 114, 182, 0.22), transparent 44%);
+  animation: eb-nebula-spin 28s linear infinite;
+}
+body[data-mode="native"][data-theme="ltd_site_nebula_drift"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_nebula_drift"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_nebula_drift"] .eb-ed-card,
+body[data-mode="native"][data-theme="ltd_site_nebula_drift"] .eb-leaderboard {
+  background: rgba(13, 6, 30, 0.78) !important;
+  border: 1px solid rgba(192, 132, 252, 0.45) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 34px rgba(168, 85, 247, 0.25) !important;
+}
+
+/* ------------------------------- LIQUID MERCURY ------------------------------- */
+body[data-mode="native"][data-theme="ltd_site_liquid_chrome"] {
+  background: linear-gradient(135deg, #090b10 0%, #1b2230 50%, #090b10 100%) !important;
+  background-size: 240% 240% !important;
+  animation: eb-prism-flow 14s ease infinite;
+}
+body[data-mode="native"][data-theme="ltd_site_liquid_chrome"] .eb-panel,
+body[data-mode="native"][data-theme="ltd_site_liquid_chrome"] .eb-crate-card,
+body[data-mode="native"][data-theme="ltd_site_liquid_chrome"] .eb-ed-card {
+  border: 1px solid rgba(226, 232, 240, 0.42) !important;
+  border-radius: 12px !important;
+  background: linear-gradient(110deg, rgba(15, 23, 42, 0.94) 35%, rgba(226, 232, 240, 0.16) 50%, rgba(15, 23, 42, 0.94) 65%) !important;
+  background-size: 250% 100% !important;
+  animation: eb-mercury-sheen 6s linear infinite;
+}
+body[data-mode="native"][data-theme="ltd_site_liquid_chrome"] .eb-btn {
+  background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 48%, #64748b 100%) !important;
+  color: #090d16 !important;
+  border: 1px solid #ffffff !important;
+}
+
+/* ------------------------------- VICE (GTA 6 INSPIRED) ------------------------------- */
+body[data-mode="native"][data-theme="site_vice"] {
+  background:
+    radial-gradient(920px 520px at 82% -6%, rgba(255, 179, 71, 0.34), transparent 62%),
+    radial-gradient(880px 520px at 14% 10%, rgba(255, 77, 166, 0.3), transparent 64%),
+    radial-gradient(760px 460px at 50% 95%, rgba(0, 229, 255, 0.16), transparent 68%),
+    linear-gradient(180deg, #10051f 0%, #1c0933 48%, #280d3a 82%, #130622 100%) !important;
+  color: #fff5f9 !important;
+}
+body[data-mode="native"][data-theme="site_vice"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 80% 18%, rgba(255, 179, 71, 0.24) 0%, rgba(255, 77, 166, 0.12) 22%, transparent 46%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 77, 166, 0.03) 0px,
+      rgba(255, 77, 166, 0.03) 2px,
+      transparent 2px,
+      transparent 10px
+    );
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-grid-bg { opacity: 0.24; }
+body[data-mode="native"][data-theme="site_vice"] .eb-nav,
+body[data-mode="native"][data-theme="site_vice"] .eb-marquee-top {
+  background: linear-gradient(90deg, rgba(19, 7, 34, 0.94), rgba(36, 12, 54, 0.92)) !important;
+  backdrop-filter: blur(14px);
+  border-bottom: 2px solid #ff4da6 !important;
+  box-shadow: 0 6px 26px rgba(255, 77, 166, 0.26);
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-marquee-top {
+  background: linear-gradient(90deg, #ff4da6, #ffb347, #00e5ff) !important;
+  color: #130722 !important;
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-nav-logo {
+  background: linear-gradient(90deg, #ff4da6, #ffb347, #00e5ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-section {
+  border-top: 2px solid rgba(255, 77, 166, 0.55) !important;
+  background: linear-gradient(180deg, rgba(25, 9, 44, 0.62), rgba(14, 5, 27, 0.42));
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-panel,
+body[data-mode="native"][data-theme="site_vice"] .eb-leaderboard,
+body[data-mode="native"][data-theme="site_vice"] .eb-vs-lobby,
+body[data-mode="native"][data-theme="site_vice"] .eb-crate-card,
+body[data-mode="native"][data-theme="site_vice"] .eb-ed-card,
+body[data-mode="native"][data-theme="site_vice"] .eb-garage-card,
+body[data-mode="native"][data-theme="site_vice"] .eb-car-card,
+body[data-mode="native"][data-theme="site_vice"] .eb-hud-item,
+body[data-mode="native"][data-theme="site_vice"] .eb-bounty-card,
+body[data-mode="native"][data-theme="site_vice"] .eb-shop-card,
+body[data-mode="native"][data-theme="site_vice"] .eb-locker-card {
+  background: linear-gradient(160deg, rgba(28, 11, 50, 0.92), rgba(16, 6, 31, 0.94)) !important;
+  border: 1px solid rgba(255, 77, 166, 0.55) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 26px rgba(255, 77, 166, 0.2), inset 0 1px 0 rgba(255, 210, 235, 0.12) !important;
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-btn {
+  border-radius: 8px !important;
+  background: linear-gradient(120deg, #ff4da6, #ffb347) !important;
+  border: 1px solid #ffd4ea !important;
+  color: #140622 !important;
+  box-shadow: 0 4px 18px rgba(255, 77, 166, 0.42) !important;
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-btn:hover:not(:disabled) {
+  background: linear-gradient(120deg, #00e5ff, #ff4da6) !important;
+  border-color: #a5f3fc !important;
+  box-shadow: 0 6px 24px rgba(0, 229, 255, 0.45) !important;
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-toggle,
+body[data-mode="native"][data-theme="site_vice"] .eb-pick,
+body[data-mode="native"][data-theme="site_vice"] .eb-nav-link {
+  border-radius: 8px !important;
+  border-color: rgba(255, 77, 166, 0.45) !important;
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-toggle.on,
+body[data-mode="native"][data-theme="site_vice"] .eb-pick.on,
+body[data-mode="native"][data-theme="site_vice"] .eb-nav-link.active {
+  background: linear-gradient(120deg, #ff4da6, #ffb347) !important;
+  color: #130722 !important;
+  border-color: #ffd4ea !important;
+  box-shadow: 0 0 18px rgba(255, 77, 166, 0.55) !important;
+}
+body[data-mode="native"][data-theme="site_vice"] .eb-h1,
+body[data-mode="native"][data-theme="site_vice"] .eb-h2,
+body[data-mode="native"][data-theme="site_vice"] .eb-ov-title,
+body[data-mode="native"][data-theme="site_vice"] .eb-shop-head {
+  background: linear-gradient(120deg, #ff4da6 0%, #ffb347 55%, #00e5ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  text-shadow: none !important;
+  filter: drop-shadow(0 0 18px rgba(255, 77, 166, 0.42));
+}
+
+/* ------------------------------- CHRISTMAS WONDERLAND ------------------------------- */
+body[data-mode="native"][data-theme="site_christmas"] {
+  background:
+    radial-gradient(900px 480px at 14% -4%, rgba(239, 68, 68, 0.24), transparent 62%),
+    radial-gradient(880px 520px at 86% 6%, rgba(34, 197, 94, 0.22), transparent 64%),
+    radial-gradient(760px 440px at 50% 96%, rgba(250, 204, 21, 0.14), transparent 68%),
+    linear-gradient(180deg, #04110b 0%, #071b12 46%, #0b2418 82%, #04110b 100%) !important;
+  color: #fffdf7 !important;
+}
+body[data-mode="native"][data-theme="site_christmas"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 20% 25%, rgba(255, 255, 255, 0.08) 0 1.5px, transparent 2px),
+    radial-gradient(circle at 75% 42%, rgba(250, 204, 21, 0.14) 0 2px, transparent 3px),
+    radial-gradient(circle at 48% 78%, rgba(255, 255, 255, 0.08) 0 1.5px, transparent 2px);
+  background-size: 220px 220px;
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-grid-bg { opacity: 0.16; }
+body[data-mode="native"][data-theme="site_christmas"] .eb-nav {
+  background: linear-gradient(90deg, rgba(6, 23, 15, 0.95), rgba(14, 38, 25, 0.94)) !important;
+  backdrop-filter: blur(14px);
+  border-bottom: 3px solid transparent !important;
+  border-image: repeating-linear-gradient(-45deg, #ef4444 0 10px, #fffdf7 10px 20px, #22c55e 20px 30px, #fffdf7 30px 40px) 1 !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45), 0 4px 18px rgba(239, 68, 68, 0.2);
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-marquee-top {
+  background: repeating-linear-gradient(
+    -45deg,
+    #b91c1c 0px,
+    #b91c1c 18px,
+    #991b1b 18px,
+    #991b1b 36px
+  ) !important;
+  color: #fffdf7 !important;
+  border-bottom: 2px solid #facc15 !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-nav-logo {
+  background: linear-gradient(90deg, #ef4444, #facc15, #4ade80);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-section {
+  border-top: 2px solid rgba(250, 204, 21, 0.35) !important;
+  background: linear-gradient(180deg, rgba(7, 25, 16, 0.65), rgba(4, 16, 10, 0.45));
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-panel,
+body[data-mode="native"][data-theme="site_christmas"] .eb-leaderboard,
+body[data-mode="native"][data-theme="site_christmas"] .eb-vs-lobby,
+body[data-mode="native"][data-theme="site_christmas"] .eb-crate-card,
+body[data-mode="native"][data-theme="site_christmas"] .eb-ed-card,
+body[data-mode="native"][data-theme="site_christmas"] .eb-garage-card,
+body[data-mode="native"][data-theme="site_christmas"] .eb-car-card,
+body[data-mode="native"][data-theme="site_christmas"] .eb-hud-item,
+body[data-mode="native"][data-theme="site_christmas"] .eb-bounty-card,
+body[data-mode="native"][data-theme="site_christmas"] .eb-shop-card,
+body[data-mode="native"][data-theme="site_christmas"] .eb-locker-card {
+  background: linear-gradient(160deg, rgba(10, 34, 22, 0.94), rgba(6, 20, 13, 0.96)) !important;
+  border: 1px solid rgba(250, 204, 21, 0.38) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 253, 247, 0.14) !important;
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-btn {
+  border-radius: 10px !important;
+  background: linear-gradient(125deg, #dc2626, #b91c1c) !important;
+  border: 1px solid #fde047 !important;
+  color: #fffdf7 !important;
+  box-shadow: 0 4px 16px rgba(220, 38, 38, 0.38) !important;
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-btn:hover:not(:disabled) {
+  background: linear-gradient(125deg, #16a34a, #22c55e) !important;
+  border-color: #fef08a !important;
+  color: #052e16 !important;
+  box-shadow: 0 6px 22px rgba(34, 197, 94, 0.42) !important;
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-toggle,
+body[data-mode="native"][data-theme="site_christmas"] .eb-pick,
+body[data-mode="native"][data-theme="site_christmas"] .eb-nav-link,
+body[data-mode="native"][data-theme="site_christmas"] .eb-sound,
+body[data-mode="native"][data-theme="site_christmas"] .eb-account {
+  border-radius: 10px !important;
+  border-color: rgba(250, 204, 21, 0.35) !important;
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-toggle.on,
+body[data-mode="native"][data-theme="site_christmas"] .eb-pick.on,
+body[data-mode="native"][data-theme="site_christmas"] .eb-nav-link.active,
+body[data-mode="native"][data-theme="site_christmas"] .eb-sound.on {
+  background: linear-gradient(125deg, #22c55e, #15803d) !important;
+  color: #fffdf7 !important;
+  border-color: #fde047 !important;
+  box-shadow: 0 0 18px rgba(34, 197, 94, 0.45) !important;
+}
+body[data-mode="native"][data-theme="site_christmas"] .eb-h1,
+body[data-mode="native"][data-theme="site_christmas"] .eb-h2,
+body[data-mode="native"][data-theme="site_christmas"] .eb-ov-title,
+body[data-mode="native"][data-theme="site_christmas"] .eb-shop-head {
+  background: linear-gradient(120deg, #f87171 0%, #fde047 52%, #4ade80 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  text-shadow: none !important;
+  filter: drop-shadow(0 0 16px rgba(250, 204, 21, 0.32));
+}
+
+/* ===========================================================================
+   Diamond Bundle Site Themes & Backdrops
+   ======================================================================== */
+body[data-mode="native"][data-theme="site_tiger"] {
+  background: repeating-linear-gradient(125deg, #140a02 0 28px, #241103 28px 48px, #ff7b001a 48px 58px) !important;
+}
+body[data-mode="native"][data-theme="site_dorific"] {
+  background: radial-gradient(circle at 20% 15%, rgba(255, 215, 0, 0.18), transparent 55%),
+    linear-gradient(160deg, #120d02 0%, #1d1504 50%, #09121f 100%) !important;
+}
+body[data-mode="native"][data-theme="site_lemon"] {
+  background: radial-gradient(circle at 80% 10%, rgba(253, 224, 71, 0.2), transparent 52%),
+    linear-gradient(180deg, #131602 0%, #1c2205 100%) !important;
+}
+body[data-mode="native"][data-theme="site_cotton_candy"] {
+  background: radial-gradient(circle at 22% 20%, rgba(255, 119, 204, 0.22), transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(103, 232, 249, 0.2), transparent 52%),
+    #170b1e !important;
+}
+body[data-mode="native"][data-theme="site_fire"] {
+  background: radial-gradient(circle at 50% 100%, rgba(255, 69, 0, 0.28), transparent 58%),
+    linear-gradient(180deg, #160502 0%, #260903 100%) !important;
+}
+body[data-mode="native"][data-theme="site_candy_cane"] {
+  background: repeating-linear-gradient(135deg, #1a0608 0 24px, #2b090d 24px 48px, rgba(255, 255, 255, 0.05) 48px 56px) !important;
+}
+body[data-mode="native"][data-theme="site_wood"] {
+  background: repeating-linear-gradient(90deg, #140d06 0 42px, #1d1208 42px 84px, #24160a 84px 92px) !important;
+}
+body[data-mode="native"][data-theme="site_ruby"] {
+  background: radial-gradient(circle at 30% 25%, rgba(225, 29, 72, 0.24), transparent 55%),
+    linear-gradient(145deg, #18040a 0%, #2c0714 100%) !important;
+}
+body[data-mode="native"][data-theme="site_ice_bundle"] {
+  background: radial-gradient(circle at 75% 18%, rgba(56, 189, 248, 0.22), transparent 55%),
+    linear-gradient(180deg, #04121c 0%, #082338 100%) !important;
+}
+
+body[data-bg="bg_tiger"] .eb-grid-bg {
+  background-image: repeating-linear-gradient(125deg, rgba(255, 123, 0, 0.12) 0 18px, transparent 18px 42px) !important;
+}
+body[data-bg="bg_dorific"] .eb-grid-bg {
+  background-image: radial-gradient(rgba(255, 215, 0, 0.2) 1.5px, transparent 2px) !important;
+  background-size: 22px 22px !important;
+}
+body[data-bg="bg_lemon"] .eb-grid-bg {
+  background-image: radial-gradient(rgba(253, 224, 71, 0.2) 2px, transparent 2.5px) !important;
+  background-size: 26px 26px !important;
+}
+body[data-bg="bg_cotton_candy"] .eb-grid-bg {
+  background-image: radial-gradient(rgba(255, 119, 204, 0.16) 2px, transparent 3px),
+    radial-gradient(rgba(103, 232, 249, 0.16) 2px, transparent 3px) !important;
+  background-size: 30px 30px !important;
+  background-position: 0 0, 15px 15px !important;
+}
+body[data-bg="bg_fire"] .eb-grid-bg {
+  background-image: linear-gradient(0deg, rgba(255, 69, 0, 0.16), transparent 60%) !important;
+}
+body[data-bg="bg_candy_cane"] .eb-grid-bg {
+  background-image: repeating-linear-gradient(45deg, rgba(255, 42, 75, 0.12) 0 12px, rgba(255, 255, 255, 0.08) 12px 24px) !important;
+}
+body[data-bg="bg_wood"] .eb-grid-bg {
+  background-image: repeating-linear-gradient(90deg, rgba(194, 120, 56, 0.1) 0 32px, transparent 32px 64px) !important;
+}
+body[data-bg="bg_ruby"] .eb-grid-bg {
+  background-image: linear-gradient(135deg, rgba(225, 29, 72, 0.14) 25%, transparent 25% 75%, rgba(225, 29, 72, 0.14) 75%) !important;
+  background-size: 32px 32px !important;
+}
+body[data-bg="bg_ice_bundle"] .eb-grid-bg {
+  background-image: radial-gradient(rgba(56, 189, 248, 0.22) 1.5px, transparent 2px) !important;
+  background-size: 20px 20px !important;
+}
+
+/* Reduced-motion accessibility guard for all animated themes */
+html[data-a11y-motion="off"] body[data-mode="native"]::before,
+html[data-a11y-motion="off"] body[data-mode="native"]::after,
+html[data-a11y-motion="off"] body[data-mode="native"] *,
+html[data-a11y-motion="off"] body[data-mode="native"] {
+  animation: none !important;
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-mode="native"]::before,
+  body[data-mode="native"]::after,
+  body[data-mode="native"] {
+    animation: none !important;
+  }
+}
+

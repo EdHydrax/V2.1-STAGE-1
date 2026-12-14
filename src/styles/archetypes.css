@@ -1,0 +1,285 @@
+/* ===========================================================================
+   Style archetypes. Every theme picks one; each reshapes fonts, borders,
+   corners, shadows, buttons and backgrounds — not just colours.
+   ======================================================================== */
+
+/* -------------------------------- NEON (Y2K) -------------------------------- */
+body[data-style="neon"] .eb-h2 { text-shadow: 3px 3px 0 color-mix(in srgb, var(--eb-magenta) 70%, transparent); }
+body[data-style="neon"] .eb-nav2 { background: color-mix(in srgb, var(--eb-black) 88%, transparent); }
+
+/* ------------------------- MOTORSPORT (FM4 inspired) ------------------------ */
+body[data-style="motorsport"] {
+  --eb-font-body: 'Titillium Web', sans-serif; --eb-font-display: 'Saira Condensed', sans-serif;
+  --eb-bw: 1px; --eb-bw2: 1px; --eb-radius: 3px; --eb-radius-btn: 0px; --eb-display-size: .9;
+  --eb-border: color-mix(in srgb, var(--eb-white) 16%, transparent);
+  --eb-shadow: 0 14px 34px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.1);
+  --eb-shadow-sm: 0 8px 20px rgba(0,0,0,.35);
+}
+body[data-style="motorsport"][data-bg="bg_grid"] .eb-grid-bg {
+  background-image:
+    linear-gradient(115deg, transparent 0 62%, color-mix(in srgb, var(--eb-lime) 9%, transparent) 62% 63.5%, transparent 63.5% 66%, color-mix(in srgb, var(--eb-lime) 5%, transparent) 66% 67%, transparent 67%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.025) 0 2px, transparent 2px 6px),
+    repeating-linear-gradient(-45deg, rgba(0,0,0,.18) 0 2px, transparent 2px 6px);
+  background-size: 100% 100%, 8px 8px, 8px 8px;
+}
+body[data-style="motorsport"][data-scheme="light"][data-bg="bg_grid"] .eb-grid-bg { opacity: .25; }
+body[data-style="motorsport"] .eb-marquee-top { background: var(--eb-lime); font-style: italic; letter-spacing: .12em; border-bottom: none; text-transform: uppercase; }
+body[data-style="motorsport"] .eb-nav2 { background: linear-gradient(180deg, var(--eb-surface), var(--eb-black)); border-bottom: 1px solid var(--eb-border); box-shadow: 0 1px 0 var(--eb-lime); }
+body[data-style="motorsport"] .eb-nav-logo { font-style: italic; text-transform: uppercase; font-weight: 800; letter-spacing: .02em; }
+body[data-style="motorsport"] .eb-nav2 .eb-nav-link { text-transform: uppercase; font-weight: 700; letter-spacing: .1em; border: none; clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); padding: 8px 16px; }
+body[data-style="motorsport"] .eb-nav2 .eb-nav-link.active { background: var(--eb-lime); color: var(--eb-black); box-shadow: none; }
+body[data-style="motorsport"] .eb-nav2 .eb-nav-link:hover:not(.active) { background: color-mix(in srgb, var(--eb-white) 10%, transparent); color: var(--eb-white); }
+body[data-style="motorsport"] .eb-h1, body[data-style="motorsport"] .eb-h2, body[data-style="motorsport"] .eb-ov-title,
+body[data-style="motorsport"] .eb-crate-name, body[data-style="motorsport"] .eb-ed-name, body[data-style="motorsport"] .eb-locker-name {
+  font-style: italic; text-transform: uppercase; font-weight: 800; letter-spacing: -.01em; text-shadow: none;
+}
+body[data-style="motorsport"] .eb-h1 { color: var(--eb-white); }
+body[data-style="motorsport"] .eb-h2 { color: var(--eb-white); position: relative; padding-left: 22px; }
+body[data-style="motorsport"] .eb-h2::before { content: ""; position: absolute; left: 0; top: 18%; bottom: 18%; width: 10px; background: var(--eb-lime); transform: skewX(-18deg); }
+body[data-style="motorsport"] .eb-h2 svg { color: var(--eb-lime); }
+body[data-style="motorsport"] .eb-section { border-top: 1px solid var(--eb-border); }
+body[data-style="motorsport"] .eb-panel, body[data-style="motorsport"] .eb-leaderboard, body[data-style="motorsport"] .eb-shop-card,
+body[data-style="motorsport"] .eb-crate-card, body[data-style="motorsport"] .eb-locker-card, body[data-style="motorsport"] .eb-deck-tile,
+body[data-style="motorsport"] .eb-deck-theme, body[data-style="motorsport"] .eb-fstat, body[data-style="motorsport"] .eb-hud-item,
+body[data-style="motorsport"] .eb-pick, body[data-style="motorsport"] .eb-star, body[data-style="motorsport"] .eb-linkcard, body[data-style="motorsport"] .eb-ed-card {
+  background: linear-gradient(135deg, var(--eb-surface) 0%, color-mix(in srgb, var(--eb-surface) 85%, var(--eb-white)) 100%);
+  border: 1px solid var(--eb-border); box-shadow: inset 0 2px 0 var(--eb-lime), 0 10px 26px rgba(0,0,0,.28);
+}
+body[data-style="motorsport"] .eb-btn {
+  clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%); padding: 12px 26px; border: none;
+  font-weight: 700; letter-spacing: .14em; font-style: italic;
+}
+body[data-style="motorsport"] .eb-btn:hover:not(:disabled) { background: var(--eb-white); color: var(--eb-black); box-shadow: none; transform: translateX(3px); }
+body[data-style="motorsport"] .eb-toggle, body[data-style="motorsport"] .eb-chip-btn { border: 1px solid var(--eb-border); clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); padding-inline: 16px; font-style: italic; }
+body[data-style="motorsport"] .eb-toggle.on, body[data-style="motorsport"] .eb-chip-btn.on { background: var(--eb-lime); color: var(--eb-black); border-color: var(--eb-lime); }
+body[data-style="motorsport"] .eb-ring-time, body[data-style="motorsport"] .eb-deck-val, body[data-style="motorsport"] .eb-fstat b { font-style: italic; font-weight: 800; }
+body[data-style="motorsport"] .eb-ring-fill { stroke-linecap: butt; }
+body[data-style="motorsport"] .eb-chip { border: none; background: var(--eb-magenta); color: var(--eb-black); clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); padding-inline: 20px; font-style: italic; }
+body[data-style="motorsport"] .eb-hint { border: none; border-left: 4px solid var(--eb-cyan); background: color-mix(in srgb, var(--eb-cyan) 8%, transparent); }
+body[data-style="motorsport"] .eb-ver-badge { clip-path: polygon(5px 0, 100% 0, calc(100% - 5px) 100%, 0 100%); transform: none; animation: none; background: var(--eb-lime); padding-inline: 10px; }
+body[data-style="motorsport"] .eb-field { border: 1px solid var(--eb-border); background: var(--eb-surface-2); }
+body[data-style="motorsport"] .eb-field:focus { border-color: var(--eb-lime); box-shadow: 0 2px 0 var(--eb-lime); }
+
+/* --------------------------------- AERO GLASS -------------------------------- */
+body[data-style="glass"] {
+  --eb-font-body: 'DM Sans', sans-serif; --eb-font-display: 'Fredoka', sans-serif; --eb-case: none;
+  --eb-bw: 1px; --eb-bw2: 1px; --eb-radius: 22px; --eb-radius-btn: 999px; --eb-display-size: .85;
+  --eb-border: color-mix(in srgb, var(--eb-white) 22%, transparent);
+  --eb-shadow: 0 18px 40px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.35);
+  --eb-shadow-sm: 0 10px 24px rgba(0,0,0,.18);
+}
+body[data-style="glass"][data-scheme="light"] { --eb-border: rgba(255,255,255,.85); --eb-shadow: 0 18px 40px rgba(20,60,90,.16), inset 0 1px 0 #fff; }
+body[data-style="glass"][data-bg="bg_grid"] .eb-grid-bg {
+  background-image:
+    radial-gradient(700px 420px at 12% 8%, color-mix(in srgb, var(--eb-lime) 28%, transparent), transparent 70%),
+    radial-gradient(640px 460px at 88% 30%, color-mix(in srgb, var(--eb-cyan) 26%, transparent), transparent 70%),
+    radial-gradient(600px 420px at 50% 100%, color-mix(in srgb, var(--eb-magenta) 18%, transparent), transparent 70%);
+  background-size: 100% 100%;
+}
+body[data-style="glass"] .eb-marquee-top { background: color-mix(in srgb, var(--eb-lime) 70%, transparent); border-bottom: 1px solid var(--eb-border); backdrop-filter: blur(10px); }
+body[data-style="glass"] .eb-nav2 { background: color-mix(in srgb, var(--eb-surface) 55%, transparent); backdrop-filter: blur(20px) saturate(160%); border-bottom: 1px solid var(--eb-border); }
+body[data-style="glass"] .eb-section { border-top: none; margin: 22px auto; max-width: 1340px; border-radius: 34px;
+  background: color-mix(in srgb, var(--eb-surface) 45%, transparent); backdrop-filter: blur(22px) saturate(150%); box-shadow: var(--eb-shadow); }
+body[data-style="glass"] .eb-panel, body[data-style="glass"] .eb-leaderboard, body[data-style="glass"] .eb-shop-card, body[data-style="glass"] .eb-crate-card,
+body[data-style="glass"] .eb-locker-card, body[data-style="glass"] .eb-deck-tile, body[data-style="glass"] .eb-deck-theme, body[data-style="glass"] .eb-fstat,
+body[data-style="glass"] .eb-hud-item, body[data-style="glass"] .eb-pick, body[data-style="glass"] .eb-star, body[data-style="glass"] .eb-linkcard, body[data-style="glass"] .eb-ed-card {
+  background: color-mix(in srgb, var(--eb-surface) 60%, transparent); border: 1px solid var(--eb-border); backdrop-filter: blur(14px);
+  box-shadow: var(--eb-shadow-sm), inset 0 1px 0 rgba(255,255,255,.3);
+}
+body[data-style="glass"] .eb-locker-card { border-top: 1px solid var(--eb-border); }
+body[data-style="glass"] .eb-btn {
+  border: 1px solid rgba(255,255,255,.5); font-weight: 700;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--eb-lime) 55%, white) 0%, var(--eb-lime) 52%, color-mix(in srgb, var(--eb-lime) 80%, black) 100%);
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--eb-lime) 35%, transparent), inset 0 1px 0 rgba(255,255,255,.7);
+}
+body[data-style="glass"] .eb-btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 10px 22px color-mix(in srgb, var(--eb-lime) 45%, transparent), inset 0 1px 0 #fff; background: linear-gradient(180deg, color-mix(in srgb, var(--eb-lime) 40%, white), var(--eb-lime)); }
+body[data-style="glass"] .eb-toggle, body[data-style="glass"] .eb-chip-btn, body[data-style="glass"] .eb-field, body[data-style="glass"] .eb-account, body[data-style="glass"] .eb-sound {
+  border: 1px solid var(--eb-border); background: color-mix(in srgb, var(--eb-surface) 50%, transparent); backdrop-filter: blur(8px);
+}
+body[data-style="glass"] .eb-toggle.on, body[data-style="glass"] .eb-chip-btn.on { background: var(--eb-cyan); color: var(--eb-black); }
+body[data-style="glass"] .eb-nav2 .eb-nav-link { border-radius: 999px; border: none; }
+body[data-style="glass"] .eb-nav2 .eb-nav-link.active { box-shadow: 0 6px 16px color-mix(in srgb, var(--eb-lime) 35%, transparent); }
+body[data-style="glass"] .eb-h1 { text-shadow: 0 6px 30px color-mix(in srgb, var(--eb-cyan) 40%, transparent); font-weight: 700; letter-spacing: -.02em; line-height: .9; }
+body[data-style="glass"] .eb-h2 { font-weight: 600; text-shadow: none; }
+body[data-style="glass"] .eb-chip, body[data-style="glass"] .eb-hint { border-radius: 999px; border-width: 1px; }
+body[data-style="glass"] .eb-canvas { border-radius: 16px; box-shadow: var(--eb-shadow); }
+
+/* --------------------------------- TERMINAL ---------------------------------- */
+body[data-style="terminal"] {
+  --eb-font-body: 'IBM Plex Mono', monospace; --eb-font-display: 'VT323', monospace;
+  --eb-bw: 1px; --eb-bw2: 1px; --eb-border: var(--eb-lime);
+  --eb-shadow: 0 0 16px color-mix(in srgb, var(--eb-lime) 35%, transparent); --eb-shadow-sm: 0 0 10px color-mix(in srgb, var(--eb-lime) 30%, transparent);
+}
+body[data-style="terminal"]::after { content: ""; position: fixed; inset: 0; z-index: 99; pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 1px, transparent 1px 3px); mix-blend-mode: multiply; }
+body[data-style="terminal"][data-scheme="light"]::after { opacity: .35; }
+body[data-style="terminal"][data-bg="bg_grid"] .eb-grid-bg { background-image: radial-gradient(ellipse at center, color-mix(in srgb, var(--eb-lime) 10%, transparent), transparent 70%); background-size: 100% 100%; }
+body[data-style="terminal"] .eb-h1, body[data-style="terminal"] .eb-h2, body[data-style="terminal"] .eb-ring-time, body[data-style="terminal"] .eb-nav-logo {
+  color: var(--eb-lime); text-shadow: 0 0 8px color-mix(in srgb, var(--eb-lime) 70%, transparent), 0 0 22px color-mix(in srgb, var(--eb-lime) 35%, transparent);
+}
+body[data-style="terminal"][data-scheme="light"] .eb-h1, body[data-style="terminal"][data-scheme="light"] .eb-h2 { text-shadow: none; }
+body[data-style="terminal"] .eb-h2::before { content: "> "; }
+body[data-style="terminal"] .eb-marquee-top { background: transparent; color: var(--eb-lime); border-bottom: 1px dashed var(--eb-lime); }
+body[data-style="terminal"] .eb-nav2 { border-bottom: 1px solid var(--eb-lime); }
+body[data-style="terminal"] .eb-nav2 .eb-nav-link.active { background: transparent; color: var(--eb-lime); border-color: var(--eb-lime); box-shadow: inset 0 -3px 0 var(--eb-lime); }
+body[data-style="terminal"] .eb-nav2 .eb-nav-link.active::before { content: ">"; }
+body[data-style="terminal"] .eb-btn { background: transparent; color: var(--eb-lime); border: 1px solid var(--eb-lime); }
+body[data-style="terminal"] .eb-btn::before { content: "["; } body[data-style="terminal"] .eb-btn::after { content: "]"; }
+body[data-style="terminal"] .eb-btn:hover:not(:disabled) { background: var(--eb-lime); color: var(--eb-black); box-shadow: var(--eb-shadow); transform: none; border-color: var(--eb-lime); }
+body[data-style="terminal"] .eb-panel, body[data-style="terminal"] .eb-shop-card, body[data-style="terminal"] .eb-crate-card, body[data-style="terminal"] .eb-locker-card,
+body[data-style="terminal"] .eb-deck-tile, body[data-style="terminal"] .eb-deck-theme, body[data-style="terminal"] .eb-fstat, body[data-style="terminal"] .eb-leaderboard {
+  background: transparent; border: 1px dashed color-mix(in srgb, var(--eb-lime) 60%, transparent);
+}
+body[data-style="terminal"] .eb-deck-tile:hover, body[data-style="terminal"] .eb-locker-card:hover { border-style: solid; box-shadow: var(--eb-shadow); transform: none; }
+
+/* ----------------------------------- 8-BIT ----------------------------------- */
+body[data-style="pixel"] {
+  --eb-font-display: 'Press Start 2P', monospace; --eb-font-body: 'VT323', monospace; --eb-display-size: .48;
+  --eb-bw: 4px; --eb-bw2: 3px; --eb-shadow: 6px 6px 0 #000; --eb-shadow-sm: 4px 4px 0 #000;
+}
+body[data-style="pixel"] .eb-landing { font-size: 19px; }
+body[data-style="pixel"][data-bg="bg_grid"] .eb-grid-bg {
+  background-image: linear-gradient(45deg, var(--eb-grid) 25%, transparent 25%, transparent 75%, var(--eb-grid) 75%), linear-gradient(45deg, var(--eb-grid) 25%, transparent 25%, transparent 75%, var(--eb-grid) 75%);
+  background-size: 32px 32px; background-position: 0 0, 16px 16px;
+}
+body[data-style="pixel"] .eb-h1 { font-size: clamp(30px, 6vw, 74px); line-height: 1.15; text-shadow: 4px 4px 0 var(--eb-magenta), 8px 8px 0 #000; }
+body[data-style="pixel"] .eb-h2 { line-height: 1.4; text-shadow: 3px 3px 0 #000; }
+body[data-style="pixel"] .eb-crate-name, body[data-style="pixel"] .eb-ed-name, body[data-style="pixel"] .eb-locker-name, body[data-style="pixel"] .eb-deck-val, body[data-style="pixel"] .eb-deck-theme-name { font-size: 13px; line-height: 1.5; }
+body[data-style="pixel"] .eb-ring-time { font-size: 38px; }
+body[data-style="pixel"] .eb-btn, body[data-style="pixel"] .eb-toggle, body[data-style="pixel"] .eb-chip-btn, body[data-style="pixel"] .eb-nav-link, body[data-style="pixel"] .eb-account {
+  font-size: 18px; box-shadow: inset -4px -4px 0 rgba(0,0,0,.35), inset 4px 4px 0 rgba(255,255,255,.25), 4px 4px 0 #000;
+}
+body[data-style="pixel"] .eb-btn:hover:not(:disabled) { transform: translate(-2px, -2px); box-shadow: inset -4px -4px 0 rgba(0,0,0,.35), inset 4px 4px 0 rgba(255,255,255,.25), 6px 6px 0 #000; }
+body[data-style="pixel"] .eb-btn:active:not(:disabled) { transform: translate(4px, 4px); box-shadow: inset 4px 4px 0 rgba(0,0,0,.35); }
+body[data-style="pixel"] .eb-panel, body[data-style="pixel"] .eb-shop-card, body[data-style="pixel"] .eb-crate-card, body[data-style="pixel"] .eb-locker-card,
+body[data-style="pixel"] .eb-deck-tile, body[data-style="pixel"] .eb-deck-theme, body[data-style="pixel"] .eb-fstat, body[data-style="pixel"] .eb-leaderboard { box-shadow: 6px 6px 0 #000; }
+body[data-style="pixel"] .eb-ring-fill { stroke-linecap: butt; filter: none; }
+
+/* -------------------------------- SWISS POSTER ------------------------------- */
+body[data-style="swiss"] {
+  --eb-font-body: 'Archivo', sans-serif; --eb-font-display: 'Archivo Black', sans-serif; --eb-display-size: .78;
+  --eb-bw: 3px; --eb-bw2: 2px; --eb-shadow: 8px 8px 0 var(--eb-white); --eb-shadow-sm: 5px 5px 0 var(--eb-white);
+}
+body[data-style="swiss"][data-bg="bg_grid"] .eb-grid-bg {
+  background-image: linear-gradient(90deg, color-mix(in srgb, var(--eb-white) 8%, transparent) 1px, transparent 1px);
+  background-size: calc(100% / 12) 100%;
+}
+body[data-style="swiss"] .eb-h1 { text-shadow: none; letter-spacing: -.05em; line-height: .86; text-transform: uppercase; }
+body[data-style="swiss"] .eb-h1-accent { color: var(--eb-lime); }
+body[data-style="swiss"] .eb-h2 { color: var(--eb-white); letter-spacing: -.03em; text-transform: uppercase; border-bottom: 6px solid var(--eb-lime); padding-bottom: 8px; display: inline-flex; }
+body[data-style="swiss"] .eb-marquee-top { background: var(--eb-white); color: var(--eb-black); text-transform: uppercase; letter-spacing: .1em; }
+body[data-style="swiss"] .eb-nav2 .eb-nav-link { font-weight: 800; letter-spacing: 0; }
+body[data-style="swiss"] .eb-nav2 .eb-nav-link.active { background: var(--eb-white); color: var(--eb-black); box-shadow: none; }
+body[data-style="swiss"] .eb-btn { background: var(--eb-lime); border-color: var(--eb-white); font-weight: 800; }
+body[data-style="swiss"] .eb-btn:hover:not(:disabled) { background: var(--eb-white); border-color: var(--eb-white); color: var(--eb-black); box-shadow: 5px 5px 0 var(--eb-lime); }
+body[data-style="swiss"] .eb-chip, body[data-style="swiss"] .eb-hint { border-style: solid; border-color: var(--eb-white); color: var(--eb-white); }
+body[data-style="swiss"] .eb-crate-name, body[data-style="swiss"] .eb-locker-name, body[data-style="swiss"] .eb-ed-name { text-transform: uppercase; letter-spacing: -.02em; font-size: 18px; }
+
+/* --------------------------------- NEO-PASTEL -------------------------------- */
+body[data-style="pastel"] {
+  --eb-font-body: 'DM Sans', sans-serif; --eb-font-display: 'Fredoka', sans-serif; --eb-case: none; --eb-display-size: .82;
+  --eb-bw: 2px; --eb-bw2: 2px; --eb-radius: 18px; --eb-radius-btn: 999px;
+  --eb-shadow: 5px 5px 0 var(--eb-white); --eb-shadow-sm: 3px 3px 0 var(--eb-white);
+}
+body[data-style="pastel"][data-bg="bg_grid"] .eb-grid-bg { background-image: radial-gradient(color-mix(in srgb, var(--eb-white) 14%, transparent) 1.5px, transparent 2px); background-size: 22px 22px; }
+body[data-style="pastel"] .eb-h1 { font-weight: 700; letter-spacing: -.03em; line-height: .9; text-shadow: 5px 5px 0 var(--eb-magenta); }
+body[data-style="pastel"] .eb-h2 { font-weight: 700; }
+body[data-style="pastel"] .eb-panel, body[data-style="pastel"] .eb-shop-card, body[data-style="pastel"] .eb-crate-card, body[data-style="pastel"] .eb-locker-card,
+body[data-style="pastel"] .eb-deck-tile, body[data-style="pastel"] .eb-deck-theme, body[data-style="pastel"] .eb-fstat, body[data-style="pastel"] .eb-leaderboard, body[data-style="pastel"] .eb-ed-card {
+  border: 2px solid var(--eb-white); box-shadow: 5px 5px 0 var(--eb-white);
+}
+body[data-style="pastel"] .eb-btn { border: 2px solid var(--eb-white); box-shadow: 3px 3px 0 var(--eb-white); font-weight: 700; }
+body[data-style="pastel"] .eb-btn:hover:not(:disabled) { box-shadow: 5px 5px 0 var(--eb-white); border-color: var(--eb-white); }
+body[data-style="pastel"] .eb-chip, body[data-style="pastel"] .eb-hint { border-radius: 999px; }
+body[data-style="pastel"] .eb-nav2 .eb-nav-link { border-radius: 999px; }
+body[data-style="pastel"] .eb-nav2 .eb-nav-link.active { box-shadow: 3px 3px 0 var(--eb-white); border: 2px solid var(--eb-white); }
+
+/* --------------------------------- BLUEPRINT --------------------------------- */
+body[data-style="blueprint"] {
+  --eb-font-body: 'IBM Plex Mono', monospace; --eb-font-display: 'Space Mono', monospace; --eb-display-size: .62;
+  --eb-bw: 1px; --eb-bw2: 1px; --eb-radius: 2px; --eb-border: color-mix(in srgb, var(--eb-white) 55%, transparent);
+  --eb-shadow: 4px 4px 0 color-mix(in srgb, var(--eb-cyan) 40%, transparent); --eb-shadow-sm: 3px 3px 0 color-mix(in srgb, var(--eb-cyan) 35%, transparent);
+}
+body[data-style="blueprint"][data-bg="bg_grid"] .eb-grid-bg {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--eb-white) 14%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--eb-white) 14%, transparent) 1px, transparent 1px),
+    linear-gradient(color-mix(in srgb, var(--eb-white) 6%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--eb-white) 6%, transparent) 1px, transparent 1px);
+  background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+}
+body[data-style="blueprint"] .eb-h1 { font-weight: 700; text-transform: uppercase; letter-spacing: -.04em; text-shadow: none; -webkit-text-stroke: 1px var(--eb-white); }
+body[data-style="blueprint"] .eb-h1-accent { color: transparent; -webkit-text-stroke: 2px var(--eb-lime); }
+body[data-style="blueprint"] .eb-h2 { font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+body[data-style="blueprint"] .eb-panel, body[data-style="blueprint"] .eb-shop-card, body[data-style="blueprint"] .eb-crate-card, body[data-style="blueprint"] .eb-locker-card,
+body[data-style="blueprint"] .eb-deck-tile, body[data-style="blueprint"] .eb-deck-theme, body[data-style="blueprint"] .eb-fstat, body[data-style="blueprint"] .eb-leaderboard, body[data-style="blueprint"] .eb-ed-card {
+  border-style: dashed; background: color-mix(in srgb, var(--eb-surface) 70%, transparent);
+}
+body[data-style="blueprint"] .eb-btn { background: transparent; color: var(--eb-lime); border: 1px solid var(--eb-lime); }
+body[data-style="blueprint"] .eb-btn:hover:not(:disabled) { background: var(--eb-lime); color: var(--eb-black); }
+body[data-style="blueprint"] .eb-marquee-top { background: transparent; color: var(--eb-cyan); border-bottom: 1px dashed var(--eb-border); }
+body[data-style="blueprint"] .eb-nav2 .eb-nav-link.active { background: transparent; color: var(--eb-lime); border: 1px dashed var(--eb-lime); box-shadow: none; }
+
+/* ----------------------------------- CHROME ---------------------------------- */
+body[data-style="chrome"] {
+  --eb-font-display: 'Orbitron', sans-serif; --eb-font-body: 'DM Sans', sans-serif; --eb-display-size: .62;
+  --eb-bw: 1px; --eb-bw2: 1px; --eb-radius: 14px; --eb-radius-btn: 999px; --eb-border: color-mix(in srgb, var(--eb-white) 28%, transparent);
+  --eb-shadow: 0 12px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.4); --eb-shadow-sm: 0 6px 16px rgba(0,0,0,.3);
+}
+body[data-style="chrome"][data-bg="bg_grid"] .eb-grid-bg {
+  background-image: linear-gradient(transparent 60%, var(--eb-grid) 60%), linear-gradient(90deg, var(--eb-grid) 1px, transparent 1px),
+    radial-gradient(900px 400px at 50% -10%, color-mix(in srgb, var(--eb-cyan) 22%, transparent), transparent 70%);
+  background-size: 100% 6px, 60px 100%, 100% 100%;
+}
+body[data-style="chrome"] .eb-h1 {
+  font-weight: 800; text-shadow: none; letter-spacing: -.02em; line-height: .95;
+  background: linear-gradient(180deg, #ffffff 0%, var(--eb-lime) 45%, color-mix(in srgb, var(--eb-lime) 50%, black) 52%, var(--eb-cyan) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+body[data-style="chrome"][data-scheme="light"] .eb-h1 { background: linear-gradient(180deg, var(--eb-white), var(--eb-lime) 55%, var(--eb-magenta)); -webkit-background-clip: text; background-clip: text; }
+body[data-style="chrome"] .eb-h1-accent { color: transparent; }
+body[data-style="chrome"] .eb-h2 { font-weight: 800; letter-spacing: .04em; }
+body[data-style="chrome"] .eb-btn, body[data-style="chrome"] .eb-toggle.on, body[data-style="chrome"] .eb-chip-btn.on, body[data-style="chrome"] .eb-nav2 .eb-nav-link.active {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--eb-lime) 35%, white) 0%, var(--eb-lime) 48%, color-mix(in srgb, var(--eb-lime) 70%, black) 52%, var(--eb-lime) 100%);
+  border: 1px solid color-mix(in srgb, var(--eb-lime) 60%, white); color: var(--eb-black); box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 4px 14px rgba(0,0,0,.3);
+}
+body[data-style="chrome"] .eb-btn:hover:not(:disabled) { filter: brightness(1.12); transform: translateY(-2px); box-shadow: inset 0 1px 0 #fff, 0 8px 20px color-mix(in srgb, var(--eb-lime) 40%, transparent); }
+body[data-style="chrome"] .eb-panel, body[data-style="chrome"] .eb-shop-card, body[data-style="chrome"] .eb-crate-card, body[data-style="chrome"] .eb-locker-card,
+body[data-style="chrome"] .eb-deck-tile, body[data-style="chrome"] .eb-deck-theme, body[data-style="chrome"] .eb-fstat, body[data-style="chrome"] .eb-leaderboard, body[data-style="chrome"] .eb-ed-card {
+  background: linear-gradient(160deg, color-mix(in srgb, var(--eb-surface) 80%, white) 0%, var(--eb-surface) 40%, var(--eb-surface-2) 100%);
+  border: 1px solid var(--eb-border); box-shadow: var(--eb-shadow);
+}
+body[data-style="chrome"] .eb-crate-name, body[data-style="chrome"] .eb-locker-name, body[data-style="chrome"] .eb-ed-name, body[data-style="chrome"] .eb-deck-val, body[data-style="chrome"] .eb-deck-theme-name { font-size: 16px; letter-spacing: .04em; }
+body[data-style="chrome"] .eb-ring-time { font-size: 48px; }
+
+/* -------------------------------- DESKTOP 98 --------------------------------- */
+body[data-style="win98"] {
+  --eb-font-body: Tahoma, Verdana, 'DM Sans', sans-serif; --eb-font-display: 'VT323', monospace; --eb-case: none;
+  --eb-bw: 2px; --eb-bw2: 2px; --eb-shadow: 2px 2px 0 #000; --eb-shadow-sm: 1px 1px 0 #000;
+  --eb-bevel: inset -1px -1px #0a0a0a, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+  --eb-bevel-in: inset -1px -1px #ffffff, inset 1px 1px #0a0a0a, inset -2px -2px #dfdfdf, inset 2px 2px #808080;
+}
+body[data-style="win98"][data-mode="native"] .eb-landing { background: var(--eb-cyan); }
+body[data-style="win98"][data-bg="bg_grid"] .eb-grid-bg { background-image: none; }
+body[data-style="win98"] .eb-marquee-top { background: linear-gradient(90deg, var(--eb-lime), color-mix(in srgb, var(--eb-lime) 40%, var(--eb-cyan))); color: #fff; border-bottom: none; }
+body[data-style="win98"] .eb-nav2 { background: var(--eb-black); box-shadow: var(--eb-bevel); border-bottom: none; }
+body[data-style="win98"] .eb-section { border-top: none; background: var(--eb-black); box-shadow: var(--eb-bevel); margin: 18px auto; max-width: 1340px; padding-top: 0; }
+body[data-style="win98"] .eb-section > .eb-h2:first-child {
+  margin: 0 0 26px; padding: 4px 10px; font: 700 15px var(--eb-font-body); letter-spacing: 0; color: #fff;
+  background: linear-gradient(90deg, var(--eb-lime), color-mix(in srgb, var(--eb-lime) 40%, var(--eb-cyan)));
+}
+body[data-style="win98"] .eb-btn, body[data-style="win98"] .eb-toggle, body[data-style="win98"] .eb-chip-btn, body[data-style="win98"] .eb-nav-link,
+body[data-style="win98"] .eb-account, body[data-style="win98"] .eb-sound, body[data-style="win98"] .eb-icon-btn, body[data-style="win98"] .eb-a11y-btn {
+  background: var(--eb-black); color: var(--eb-white); border: none; box-shadow: var(--eb-bevel); font-weight: 400; letter-spacing: 0;
+}
+body[data-style="win98"] .eb-btn:hover:not(:disabled) { transform: none; box-shadow: var(--eb-bevel), 0 0 0 1px var(--eb-white); background: var(--eb-black); }
+body[data-style="win98"] .eb-btn:active:not(:disabled), body[data-style="win98"] .eb-toggle.on, body[data-style="win98"] .eb-chip-btn.on, body[data-style="win98"] .eb-nav2 .eb-nav-link.active {
+  box-shadow: var(--eb-bevel-in); background: var(--eb-surface-2); color: var(--eb-white); transform: none;
+}
+body[data-style="win98"] .eb-panel, body[data-style="win98"] .eb-shop-card, body[data-style="win98"] .eb-crate-card, body[data-style="win98"] .eb-locker-card,
+body[data-style="win98"] .eb-deck-tile, body[data-style="win98"] .eb-deck-theme, body[data-style="win98"] .eb-fstat, body[data-style="win98"] .eb-leaderboard, body[data-style="win98"] .eb-ed-card {
+  background: var(--eb-black); border: none; box-shadow: var(--eb-bevel);
+}
+body[data-style="win98"] .eb-field { background: #fff; color: #000; border: none; box-shadow: var(--eb-bevel-in); }
+body[data-style="win98"] .eb-h1 { text-shadow: 3px 3px 0 var(--eb-lime); }
+body[data-style="win98"][data-scheme="dark"] { --eb-bevel: inset -1px -1px #000, inset 1px 1px #5a5a5a, inset -2px -2px #222, inset 2px 2px #3a3a3a; --eb-bevel-in: inset 1px 1px #000, inset -1px -1px #5a5a5a; }
+body[data-style="win98"][data-scheme="dark"] .eb-field { background: var(--eb-surface-2); color: var(--eb-white); }
+

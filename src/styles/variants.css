@@ -1,0 +1,81 @@
+/* ===========================================================================
+   Theme flavours (data-variant 0-3). Layered on top of the style archetype so
+   every theme gets its own background texture, heading treatment, card style
+   and display font — even two themes of the same archetype look different.
+   ======================================================================== */
+.eb-grid-bg::after { content: ""; position: absolute; inset: 0; pointer-events: none; }
+
+/* ---- 1: TILT — diagonal pinstripes, tilted headings, sticker cards ---- */
+body[data-variant="1"][data-bg="bg_grid"] .eb-grid-bg::after {
+  background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--eb-magenta) 7%, transparent) 0 2px, transparent 2px 18px);
+}
+body[data-variant="1"] .eb-h2 { transform: rotate(-1.2deg); transform-origin: left; }
+body[data-variant="1"] .eb-h1 { transform: rotate(-2deg); }
+body[data-variant="1"] .eb-chip { transform: rotate(-3deg); }
+body[data-variant="1"] .eb-cdeck > :nth-child(odd), body[data-variant="1"] .eb-locker-card:nth-child(4n+1), body[data-variant="1"] .eb-crate-card:nth-child(odd) { rotate: -.6deg; }
+body[data-variant="1"] .eb-cdeck > :nth-child(even), body[data-variant="1"] .eb-locker-card:nth-child(4n+3), body[data-variant="1"] .eb-crate-card:nth-child(even) { rotate: .6deg; }
+body[data-variant="1"] .eb-btn-alt { background: var(--eb-cyan); border-color: var(--eb-cyan); }
+body[data-variant="1"] .eb-marquee-top { background: var(--eb-cyan); }
+
+/* ---- 2: GLOW — dot matrix, neon glow, glowing cards ---- */
+body[data-variant="2"][data-bg="bg_grid"] .eb-grid-bg::after {
+  background: radial-gradient(color-mix(in srgb, var(--eb-lime) 16%, transparent) 1.4px, transparent 2px) 0 0 / 20px 20px,
+    radial-gradient(900px 500px at 80% 0%, color-mix(in srgb, var(--eb-magenta) 12%, transparent), transparent 70%);
+}
+body[data-variant="2"][data-scheme="dark"] .eb-h1 { filter: drop-shadow(0 0 18px color-mix(in srgb, var(--eb-lime) 45%, transparent)); }
+body[data-variant="2"] .eb-h2 { text-shadow: 0 0 18px color-mix(in srgb, var(--eb-lime) 55%, transparent); }
+body[data-variant="2"] .eb-panel, body[data-variant="2"] .eb-deck-tile, body[data-variant="2"] .eb-deck-theme, body[data-variant="2"] .eb-locker-card,
+body[data-variant="2"] .eb-crate-card, body[data-variant="2"] .eb-shop-card, body[data-variant="2"] .eb-fstat {
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--eb-cyan) 35%, transparent), 0 0 24px color-mix(in srgb, var(--eb-cyan) 16%, transparent);
+}
+body[data-variant="2"] .eb-nav2 .eb-nav-link.active { box-shadow: 0 0 18px color-mix(in srgb, var(--eb-lime) 60%, transparent); }
+body[data-variant="2"] .eb-btn:not(:disabled) { animation: eb-pulse-glow 2.8s ease-in-out infinite; }
+@keyframes eb-pulse-glow { 50% { filter: drop-shadow(0 0 10px color-mix(in srgb, var(--eb-lime) 70%, transparent)); } }
+body[data-variant="2"] .eb-marquee-top { background: linear-gradient(90deg, var(--eb-magenta), var(--eb-cyan), var(--eb-lime)); }
+
+/* ---- 3: POSTER — big blocky grid, highlighter headings, hard offset shadows ---- */
+body[data-variant="3"][data-bg="bg_grid"] .eb-grid-bg::after {
+  background: linear-gradient(color-mix(in srgb, var(--eb-white) 6%, transparent) 2px, transparent 2px) 0 0 / 120px 120px,
+    linear-gradient(90deg, color-mix(in srgb, var(--eb-white) 6%, transparent) 2px, transparent 2px) 0 0 / 120px 120px;
+}
+body[data-variant="3"] .eb-h2 { background: linear-gradient(transparent 58%, color-mix(in srgb, var(--eb-magenta) 45%, transparent) 58% 90%, transparent 90%); padding-right: 10px; width: fit-content; }
+body[data-variant="3"] .eb-h1-accent { color: var(--eb-cyan); }
+body[data-variant="3"] .eb-deck-tile, body[data-variant="3"] .eb-locker-card, body[data-variant="3"] .eb-crate-card, body[data-variant="3"] .eb-shop-card, body[data-variant="3"] .eb-fstat {
+  box-shadow: 7px 7px 0 var(--eb-cyan);
+}
+body[data-variant="3"] .eb-deck-tile:hover, body[data-variant="3"] .eb-locker-card:hover, body[data-variant="3"] .eb-crate-card:hover { box-shadow: 11px 11px 0 var(--eb-magenta); }
+body[data-variant="3"] .eb-btn { background: var(--eb-magenta); border-color: var(--eb-magenta); }
+body[data-variant="3"] .eb-btn-alt { background: var(--eb-lime); border-color: var(--eb-lime); }
+body[data-variant="3"] .eb-nav2 .eb-nav-link.active { background: var(--eb-magenta); border-color: var(--eb-magenta); }
+body[data-variant="3"] .eb-marquee-top { background: var(--eb-white); color: var(--eb-black); }
+
+/* ---- display-font flavours per archetype ---- */
+body[data-style="neon"][data-variant="1"] { --eb-font-display: 'Bungee', sans-serif; --eb-display-size: .62; }
+body[data-style="neon"][data-variant="2"] { --eb-font-display: 'Monoton', sans-serif; --eb-display-size: .6; }
+body[data-style="neon"][data-variant="3"] { --eb-font-display: 'Righteous', sans-serif; --eb-display-size: .72; }
+body[data-style="glass"][data-variant="1"], body[data-style="glass"][data-variant="3"] { --eb-font-display: 'Righteous', sans-serif; }
+body[data-style="pastel"][data-variant="1"] { --eb-font-display: 'Bungee', sans-serif; --eb-display-size: .6; }
+body[data-style="pastel"][data-variant="2"] { --eb-font-display: 'Righteous', sans-serif; }
+body[data-style="pastel"][data-variant="3"] { --eb-font-display: 'Rubik Mono One', sans-serif; --eb-display-size: .55; }
+body[data-style="swiss"][data-variant="1"], body[data-style="swiss"][data-variant="3"] { --eb-font-display: 'Rubik Mono One', sans-serif; --eb-display-size: .6; }
+body[data-style="terminal"][data-variant="1"], body[data-style="terminal"][data-variant="3"] { --eb-font-display: 'Space Mono', monospace; --eb-display-size: .62; }
+body[data-style="chrome"][data-variant="1"] { --eb-font-display: 'Monoton', sans-serif; --eb-display-size: .6; }
+body[data-style="chrome"][data-variant="3"] { --eb-font-display: 'Righteous', sans-serif; --eb-display-size: .72; }
+body[data-style="blueprint"][data-variant="1"], body[data-style="blueprint"][data-variant="3"] { --eb-font-display: 'IBM Plex Mono', monospace; }
+body[data-style="pixel"][data-variant="2"] { --eb-font-display: 'VT323', monospace; --eb-display-size: 1; }
+body[data-style="motorsport"][data-variant="2"] { --eb-font-display: 'Bungee', sans-serif; --eb-display-size: .6; }
+body[data-style="win98"][data-variant="2"], body[data-style="win98"][data-variant="3"] { --eb-font-display: 'Press Start 2P', monospace; --eb-display-size: .45; }
+body[data-style="win98"][data-variant="2"] .eb-h1 { font-size: clamp(30px, 6vw, 70px); line-height: 1.2; }
+
+/* motorsport / pixel / win98 keep their signature backgrounds clean */
+body[data-style="win98"] .eb-grid-bg::after, body[data-style="motorsport"][data-variant="3"] .eb-grid-bg::after { display: none; }
+
+html[data-a11y-motion="off"] .eb-btn { animation: none !important; }
+
+/* console themes: real-console typefaces (set inline by applyTheme) */
+body[data-console="1"] .eb-h1, body[data-console="1"] .eb-h2, body[data-console="1"] .eb-nav-logo {
+  font-weight: var(--eb-display-weight, 700); font-style: var(--eb-display-style, normal);
+}
+body[data-console="1"][data-theme="ltd_site_playstation"] .eb-h1, body[data-console="1"][data-theme="ltd_site_playstation"] .eb-h2 { letter-spacing: .02em; text-transform: none; }
+body[data-console="1"][data-theme="ltd_site_xbox"] .eb-h1, body[data-console="1"][data-theme="ltd_site_xbox"] .eb-h2 { text-transform: uppercase; letter-spacing: .04em; }
+

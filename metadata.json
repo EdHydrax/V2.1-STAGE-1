@@ -1,0 +1,6 @@
+{
+  "name": "Edward's Playground",
+  "description": "Retro Y2K arcade, focus timer, study tools, lucky-block crates, online versus games, and community pixel canvas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
